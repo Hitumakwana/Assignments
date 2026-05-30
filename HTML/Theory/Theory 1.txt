@@ -1,0 +1,53 @@
+1. Explain the structure of an HTML document and the purpose of DOCTYPE.
+
+Ans.  <!DOCTYPE html>
+      <html>
+      <head>
+          <title>My Web Page</title>
+      </head>
+      <body>
+          <h1>Welcome to My Website</h1>
+          <p>This is a sample HTML page.</p>
+      </body>
+      </html>
+
+
+
+      Explanation of Each Part
+
+      <!DOCTYPE html>
+      Declares that the document is an HTML5 document.
+      Helps browsers render the page correctly.
+      
+      <html>
+      The root element of the HTML document.
+      Contains all other HTML elements.
+
+      <head>
+      Contains metadata about the webpage.
+      Includes the title, character encoding, CSS links, and other information not displayed on the page.
+      
+      <title>
+      Specifies the title of the webpage.
+      Appears on the browser tab.
+     
+      <body>
+      Contains all the visible content of the webpage, such as text, images, links, tables, and forms.
+   
+      <h1> and <p>
+      <h1> defines a main heading.
+
+      <p> defines a paragraph.
+      
+      Purpose of DOCTYPE
+
+      The <!DOCTYPE html> declaration:
+
+      Tells the browser that the document uses HTML5.
+      Ensures the browser displays the page in standards mode.
+      Helps maintain compatibility across different browsers.
+      Prevents browsers from using quirks mode, which can cause inconsistent rendering.
+      Conclusion
+
+      The HTML document structure provides a framework for organizing webpage content. 
+      The DOCTYPE declaration is important because it informs the browser about the HTML version being used and ensures proper rendering of the webpage.

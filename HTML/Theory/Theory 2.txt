@@ -1,0 +1,46 @@
+2. List and explain at least five common HTML tags used in website design.
+
+Ans.   1.<html> Tag
+       The root element of an HTML document.
+       It contains all the content of the webpage.
+
+       Example:
+
+       <html>
+          ...
+       </html>
+       
+       2.<head> Tag
+       Contains information about the webpage, such as the title, metadata, and links to stylesheets.
+       This content is not displayed directly on the webpage.
+
+       Example:
+
+       <head>
+          <title>My Website</title>
+       </head>
+    
+       3.<body> Tag
+       Contains all the visible content of the webpage, such as text, images, links, and buttons.
+
+       Example:
+
+       <body>
+          <h1>Welcome to My Website</h1>
+       </body>
+
+       4.<h1> Tag
+       Used to define the main heading of a webpage.
+       HTML provides heading tags from <h1> to <h6>, where <h1> is the largest and most important.
+
+       Example:
+
+       <h1>Website Design Basics</h1>
+       
+       5.<p> Tag
+       Used to create paragraphs of text.
+       Helps organize and display written content clearly.
+
+       Example:
+
+       <p>This is a paragraph on a webpage.</p>

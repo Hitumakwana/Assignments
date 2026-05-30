@@ -1,0 +1,27 @@
+3. Describe the difference between block-level and inline elements in HTML.
+
+Ans.  i.Block-Level Elements
+
+	Start on a new line.
+	Take up the full width available by default.
+	Can contain both block and inline elements
+	Used to create the main structure of a webpage.
+	Examples: <div>, <p>, <h1>–<h6>
+
+	<div>This is a block-level element.</div>
+        <p>This is another block-level element.</p>
+
+
+     ii.Inline Elements
+
+	Do not start on a new line.
+	Take up only as much width as needed.
+	Usually contain only text or other inline elements.
+	Used to style or format small parts of content.
+	Examples: <span>, <a>, <strong>, <em>, <img>
+
+	<span>This is an inline element.</span>
+        <a href="#">This is also an inline element.</a>
+
+
+
